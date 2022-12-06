@@ -23,7 +23,7 @@ install.packages("mpiBpred")
 Load and attach package
 
 ```r
-library("bpred")
+library("mpiBpred")
 ```
 
 Run the app
