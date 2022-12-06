@@ -15,7 +15,7 @@ options(repos = c(getOption("repos"), PANDORA = "https://Pandora-IsoMemo.github.
 Load and Install R Package
 
 ```r
-install.packages("bpred")
+install.packages("mpiBpred")
 ```
 
 ## Start the app
