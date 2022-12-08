@@ -34,7 +34,7 @@ bpred::startApplication()
 
 ---
 
-# Alternative: Run application in a Docker Container
+# Alternative: Run application in a docker container
 
 ## Install docker
 
