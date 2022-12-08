@@ -50,7 +50,7 @@ Run this code in a local terminal
 docker pull ghcr.io/pandora-isomemo/bpred:main`
 ```
 
-## Start the Application
+## Start the application
 
 Start the App with this command:
 
