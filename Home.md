@@ -1,5 +1,8 @@
-Welcome to the Bpred wiki.
+Welcome to the Bpred wiki!
 
-You can access the App via https://isomemoapp.com/app/bpred
+To access the Application you have two options:
 
-Please choose your topic from the sidebar on the right
+1. You can access the Web App via:
+   * https://pandoraapp.earth/app/bpred or
+   * https://isomemoapp.com/app/bpred [this may be slow]
+2. Install the app locally - Instructions can be found under [Getting-started](https://github.com/Pandora-IsoMemo/bpred/wiki/Getting-started)
